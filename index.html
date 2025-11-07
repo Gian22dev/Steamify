@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steamify</title>
+    <link rel="icon" type="/image.png" href="steamify.png">
+    <link rel="stylesheet" href="Steamifystyle.css">
+</head>
+<body>
+    <header>
+        <div id="aSide">
+            <img src="./steamify.png" id="steamifyIcon">
+            <div id="aSideButtons">
+                <button id="homeButton">
+                    <img src="./homeButton.png" id="homeButtonImg">
+                </button>
+                <div id="songRequest">
+                    <img src="./compassButton.png" id="compassButtonImg">
+                    <input type="text" placeholder="¿Qué quieres reproducir?" id="songText">
+                    <img src="./folderButton.png" id="folderButton">
+                </div>
+            </div>
+        </div>
+        <aside id="bSide">
+            <div id="beforeLine">
+                <p class="pHover">Premium</p>
+                <p class="pHover">Ayuda</p>
+                <p class="pHover">Descargar</p>
+            </div>
+            <div id="afterLine">
+                <p class="pHover" id="downloadP"><img src="./downloadButton.png" width="18px" height="18px">Instalar aplicación</p>
+                <p class="pHover">Registrarse</p>
+                <button id="logIn">Iniciar sesión</button>
+            </div>
+        </aside>
+    </header>
+    <main>
+        <div id="mainLeft">
+            <div id="mainLeftTop">
+                <p>Tu biblioteca</p>
+                <button>
+                    <img src="./plus.png">
+                </button>
+            </div>
+            <div id="mainLeftCenter">
+                <div id="playlistMaker" class="mLCContainer">
+                    <p style="font-weight: bold;">Crea tu primera playlist</p>
+                    <p>¡Es muy fácil! Te vamos a ayudar</p>
+                    <button>Crear playlist</button>
+                </div>
+                <div id="podcastSearcher" class="mLCContainer">
+                    <p style="font-weight: bold;">Busquemos algunos podcasts para seguir</p>
+                    <p>Te mantendremos al tanto de los nuevos episodios.</p>
+                    <button>Explorar podcasts</button>
+                </div>
+            </div>
+            <div id="mainLeftBottom">
+                <table id="mLBTable">
+                    <tr>
+                        <td>Legal</td>
+                        <td>Seguridad y Centro de Privacidad</td>
+                        <td>Política de Privacidad</td>
+                    </tr>
+                    <tr>
+                        <td>Cookies</td>
+                        <td>Sobre los anuncios</td>
+                        <td>Accesibilidad</td>
+                    </tr>
+                    <tr>
+                        <td style="color: white;" class="tdHover">Cookies</td>
+                    </tr>
+                </table>
+            </div>
+            <button id="lang">
+                <img src="./globe-alt.png" width="20px">
+                Español de Latinoamérica
+            </button>
+        </div>
+        <aside id="mainRight">
+            <div class="groups">
+                <div class="upperText">
+                    <h2 class="tdHover">Canciones del momento</h2>
+                    <p class="tdHover">Mostrar todo</p>
+                </div>
+                <div class="content">
+                    <div class="item">
+                        <img src="./thisIsWhy.png" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Crave</h4>
+                            <p class="artist tdHover">Paramore</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./misadventures.jpg" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Today I Saw The Whole World</h4>
+                            <p class="artist tdHover">Pierce The Veil</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./thisIsWhy.png" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Thick Skull</h4>
+                            <p class="artist tdHover">Paramore</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./theBlackParade.jpg" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Dead!</h4>
+                            <p class="artist tdHover">My Chemical Romance</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./misadventures.jpg" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Song For Isabelle</h4>
+                            <p class="artist tdHover">Pierce The Veil</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="groups">
+                <div class="upperText">
+                    <h2 class="tdHover">Artistas populares</h2>
+                    <p class="tdHover">Mostrar todo</p>
+                </div>
+                <div class="content">
+                    <div class="item">
+                        <img src="./paramorePic.jpg" width="150px" class="artistPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Paramore</h4>
+                            <p class="artist tdHover">Artista</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./pierceTheVeilPic.jpg" width="150px" class="artistPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Pierce The Veil</h4>
+                            <p class="artist tdHover">Artista</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./myChemicalRomancePic.png" width="150px" class="artistPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">My Chemical Romance</h4>
+                            <p class="artist tdHover">Artista</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./palayeRoyalePic.jpg" width="150px" class="artistPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Palaye Royale</h4>
+                            <p class="artist tdHover">Artista</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./thePrettyReckless.jpg" width="150px" class="artistPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">The Pretty Reckless</h4>
+                            <p class="artist tdHover">Artista</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="groups">
+                <div class="upperText">
+                    <h2 class="tdHover">Álbumes y sencillos populares</h2>
+                    <p class="tdHover">Mostrar todo</p>
+                </div>
+                <div class="content">
+                    <div class="item">
+                        <img src="./thisIsWhy.png" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">This Is Why</h4>
+                            <p class="artist tdHover">Paramore</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./misadventures.jpg" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Misadventures</h4>
+                            <p class="artist tdHover">Pierce The Veil</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./collideWithTheSky.jpg" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Collide With The Sky</h4>
+                            <p class="artist tdHover">Pierce The Veil</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./brandNewEyes.png" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">Brand New Eyes</h4>
+                            <p class="artist tdHover">Paramore</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./thisIsWhy.png" width="150px" class="songPic">
+                        <button class="playButton">
+                            <img src="./play.png" width="30px">
+                        </button>
+                        <div class="credits">
+                            <h4 class="songName tdHover">You First</h4>
+                            <p class="artist tdHover">Paramore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="mainRightEnd">
+                <div id="options">
+                    <div>
+                        <h4>Compañía</h4>
+                        <p class="tdHover">Acerca de</p>
+                        <p class="tdHover">Empleo</p>
+                        <p class="tdHover">For the Record</p>
+                    </div>
+                    <div>
+                        <h4>Comunidades</h4>
+                        <p class="tdHover">Para artistas</p>
+                        <p class="tdHover">Desarrolladores</p>
+                        <p class="tdHover">Publicidad</p>
+                        <p class="tdHover">Inversionistas</p>
+                        <p class="tdHover">Proveedores</p>
+                    </div>
+                    <div>
+                        <h4>Enlaces útiles</h4>
+                        <p class="tdHover">Ayuda</p>
+                        <p class="tdHover">App móvil gratis</p>
+                        <p class="tdHover">Contenido popular por país</p>
+                        <p class="tdHover">Import your music</p>
+                    </div>
+                    <div>
+                        <h4>Planes de Steamify</h4>
+                        <p class="tdHover">Premium individual</p>
+                        <p class="tdHover">Premium Duo</p>
+                        <p class="tdHover">Premium Familiar</p>
+                        <p class="tdHover">Premium para Estudiantes</p>
+                        <p class="tdHover">Versión gratuita</p>
+                    </div>
+                </div>
+                <div id="socialMedia">
+                    <button class="sMButton">
+                        <img src="./instagramIcon.png" width="20px">
+                    </button>
+                    <button class="sMButton">
+                        <img src="./twitterIcon.png" width="20px">
+                    </button>
+                    <button class="sMButton">
+                        <img src="./facebookIcon.png" width="20px">
+                    </button>
+                </div>
+            </div>
+            <p id="copyRight">©2025 Steamify AB</p>
+        </aside>
+    </main>
+    <footer>
+        <div id="insideFooter">
+            <div id="footerLeft">
+                <p style="font-weight:bold;">Muestra de Steamify</p>
+                <p>Regístrate para acceder a canciones y podcasts ilimitados con algunos anuncios. No necesitas tarjeta de crédito.</p>
+            </div>
+            <button>Regístrate gratis</button>
+        </div>
+    </footer>
+</body>
+</html>
